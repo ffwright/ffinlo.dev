@@ -1,0 +1,30 @@
+disabled = false
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "Ffinlo"
+description = "ML Engineer / Data Scientist"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  logo = "img/ff-header.svg"
+  # secondaryLogo = "img/secondary-logo.png"
+  # description = "My awesome website"
+  # copyright = "Copy, _right?_ :thinking_face:"
+
+[params.author]
+   name = "Ffinlo Wright"
+   email = "contact@ffinlo.dev"
+   image = "img/ff-mark.svg"
+   imageQuality = 96
+   headline = "ML Engineer / Data Scientist @ Plan.com"
+   bio = "Coming soon..."
+  links = [
+    { email = "mailto:contact@ffinlo.dev" },
+    { github = "https://github.com/ffwright" },
+    { linkedin = "https://linkedin.com/in/ffinlowright" },
+
+  ]

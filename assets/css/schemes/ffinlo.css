@@ -1,0 +1,36 @@
+:root {
+  --color-neutral: 255, 255, 255;
+  /* Near-black to dark grey — inspired by #0a0a0a holding page */
+  --color-neutral-50: 250, 250, 250;
+  --color-neutral-100: 244, 244, 244;
+  --color-neutral-200: 220, 220, 220;
+  --color-neutral-300: 180, 180, 180;
+  --color-neutral-400: 140, 140, 140;
+  --color-neutral-500: 100, 100, 100;
+  --color-neutral-600: 70, 70, 70;
+  --color-neutral-700: 40, 40, 40;
+  --color-neutral-800: 18, 18, 18;
+  --color-neutral-900: 10, 10, 10;
+  /* Teal #14b8a6 as primary */
+  --color-primary-50: 240, 253, 250;
+  --color-primary-100: 204, 251, 241;
+  --color-primary-200: 153, 246, 228;
+  --color-primary-300: 94, 234, 212;
+  --color-primary-400: 45, 212, 191;
+  --color-primary-500: 20, 184, 166;
+  --color-primary-600: 13, 148, 136;
+  --color-primary-700: 15, 118, 110;
+  --color-primary-800: 17, 94, 89;
+  --color-primary-900: 19, 78, 74;
+  /* Slightly warmer teal for secondary */
+  --color-secondary-50: 236, 254, 255;
+  --color-secondary-100: 207, 250, 254;
+  --color-secondary-200: 165, 243, 252;
+  --color-secondary-300: 103, 232, 249;
+  --color-secondary-400: 34, 211, 238;
+  --color-secondary-500: 6, 182, 212;
+  --color-secondary-600: 8, 145, 178;
+  --color-secondary-700: 14, 116, 144;
+  --color-secondary-800: 21, 94, 117;
+  --color-secondary-900: 22, 78, 99;
+}
